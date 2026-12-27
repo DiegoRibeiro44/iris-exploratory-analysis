@@ -49,3 +49,7 @@ python src/iris_exploratory_analysis.py
 ## Resultado esperado
 
 O script imprime as dimensões do dataset, a contagem por espécie e estatísticas agregadas, e exibe (via `plt.show()`) os gráficos exploratórios.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
